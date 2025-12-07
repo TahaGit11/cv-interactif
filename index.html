@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Interactif - Taha</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER FIXE SIMPLE -->
+    <header class="header fixed-top px-3">
+        <span class="header-title">devTaha</span>
+    </header>
+
+    <!-- NAVBAR TABS -->
+    <ul class="nav nav-tabs custom-tabs justify-content-center mt-5">
+        <li class="nav-item">
+            <a class="nav-link active" data-section="info">
+                <i class="bi bi-person-circle"></i> Informations
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-section="formation">
+                <i class="bi bi-journal-bookmark"></i> Formation
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-section="competences">
+                <i class="bi bi-gear-fill"></i> Compétences
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-section="experiences">
+                <i class="bi bi-briefcase-fill"></i> Expériences
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-section="projets">
+                <i class="bi bi-folder-fill"></i> Projets
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" data-section="interets">
+                <i class="bi bi-star-fill"></i> Centres d'intérêt
+            </a>
+        </li>
+    </ul>
+
+    <!-- SECTIONS DU CV -->
+    <div class="container py-4">
+
+        <!-- SECTION INFORMATIONS -->
+        <section id="info" class="cv-section active-section">
+            <div class="row align-items-center">
+
+                <div class="col-md-4">
+                    <div class="profile-card">
+                        <img src="images/photo.jpg" class="profile-img" alt="Photo de profil">
+                    </div>
+
+                    <!-- Signature sous l'image -->
+                    <p class="signature-text fade-paragraph">
+                        Building meaningful digital experiences through creative code.
+                    </p>
+                </div>
+
+                <div class="col-md-8">
+                    <h2 class="section-title fade-paragraph" id="info-name">Taha HAJJOUCHI</h2>
+                    <p class="fade-paragraph" id="info-title"><strong>Étudiant, Développeur Web</strong></p>
+
+                    <p class="fade-paragraph" id="info-contact">
+                        <i class="bi bi-geo-alt contact-icon"></i> Marrakech, Maroc<br>
+                        <i class="bi bi-envelope contact-icon"></i> tahahajjouchi@gmail.com<br>
+                        <i class="bi bi-telephone contact-icon"></i> 06 28 03 39 92
+                    </p>
+
+                    <p class="fade-paragraph" id="info-text">
+                        Motivé, passionné par la programmation web et toujours prêt à apprendre de nouvelles technologies.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION FORMATION -->
+        <section id="formation" class="cv-section">
+            <div class="section-content fade-in-section">
+                <h2 class="section-title">Formation</h2>
+                <ul>
+                    <li>
+                        <i class="bi bi-mortarboard-fill"></i> Baccalauréat Sciences Physiques (2022 – 2023)<br>
+                        Formation basée sur les matières scientifiques fondamentales.<br>
+                        Acquisition d’une bonne base en logique et en raisonnement.
+                    </li>
+                    <li>
+                        <i class="bi bi-laptop-fill"></i> Formation Développement Web (2024 – 2025)<br>
+                        HTML5, CSS, JavaScript<br>
+                        Bootstrap, Git & GitHub<br>
+                        Réalisation de plusieurs mini-projets web personnels
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECTION COMPETENCES -->
+        <section id="competences" class="cv-section">
+            <div class="section-content fade-in-section">
+                <h2 class="section-title">Compétences</h2>
+
+                <h4><i class="bi bi-translate"></i> Langues</h4>
+                <ul>
+                    <li>Arabe : langue maternelle</li>
+                    <li>Français : niveau intermédiaire</li>
+                    <li>Anglais : niveau intermédiaire</li>
+                </ul>
+
+                <h4><i class="bi bi-people-fill"></i> Soft Skills</h4>
+                <ul>
+                    <li>Organisation</li>
+                    <li>Communication</li>
+                    <li>Résolution de problèmes</li>
+                    <li>Travail en équipe</li>
+                    <li>Autonomie</li>
+                </ul>
+
+                <h4><i class="bi bi-code-slash"></i> Compétences techniques</h4>
+                <ul>
+                    <li>HTML5 / CSS3 — Mise en page, responsive</li>
+                    <li>JavaScript — DOM, événements, animations</li>
+                    <li>Bootstrap 5 — Composants, grille</li>
+                    <li>Git & GitHub — Versioning, branches</li>
+                    <li>VS Code — Extensions, debugging</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECTION EXPERIENCES -->
+        <section id="experiences" class="cv-section">
+            <div class="section-content fade-in-section">
+                <h2 class="section-title">Expériences</h2>
+
+                <h4><i class="bi bi-person-workspace"></i> Projets personnels (2024 – 2025)</h4>
+                <ul>
+                    <li>Création de mini-sites web statiques</li>
+                    <li>Exercices HTML / CSS / JavaScript</li>
+                    <li>Résolution d’exercices de programmation</li>
+                    <li>Création d’interfaces interactives simples</li>
+                </ul>
+
+                <h4><i class="bi bi-journal-code"></i> Travaux scolaires</h4>
+                <ul>
+                    <li>TP en développement web</li>
+                    <li>Petites applications JavaScript</li>
+                    <li>Participation aux projets de classe</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECTION PROJETS -->
+        <section id="projets" class="cv-section">
+            <div class="section-content fade-in-section">
+                <h2 class="section-title">Projets</h2>
+
+                <h4><i class="bi bi-globe2"></i> Portfolio personnel</h4>
+                <ul>
+                    <li>Page d’accueil animée</li>
+                    <li>Sections interactives</li>
+                    <li>Utilisation de Bootstrap</li>
+                </ul>
+
+                <h4><i class="bi bi-window-desktop"></i> Page web interactive</h4>
+                <ul>
+                    <li>Transitions et animations</li>
+                    <li>Interactions JavaScript</li>
+                    <li>Design propre et moderne</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECTION INTERETS -->
+        <section id="interets" class="cv-section">
+            <div class="section-content fade-in-section">
+                <h2 class="section-title">Centres d'intérêt</h2>
+
+                <h4><i class="bi bi-code-slash"></i> Développement web</h4>
+                <h4><i class="bi bi-palette-fill"></i> Design UI/UX</h4>
+                <h4><i class="bi bi-lightbulb-fill"></i> Apprentissage des nouvelles technologies</h4>
+                <h4><i class="bi bi-trophy-fill"></i> Sport : Football / Gym</h4>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER FIXE -->
+    <footer class="footer fixed-bottom text-center py-3">
+        <div class="container">
+            <span>© 2025 devTaha</span>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+

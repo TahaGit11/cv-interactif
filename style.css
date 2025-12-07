@@ -1,0 +1,181 @@
+/* HEADER FIXE SIMPLE */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    padding: 10px 15px;
+}
+
+.header-title {
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: #0d6efd;
+}
+
+/* NAV TABS + ICÔNES */
+.custom-tabs .nav-link {
+    font-weight: 600;
+    color: #0d6efd;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.5s ease;
+}
+
+.custom-tabs .nav-link i {
+    color: #0d6efd;
+    font-size: 1.1rem;
+    transition: color 0.5s ease;
+}
+
+.custom-tabs .nav-link.active {
+    color: #fff !important;
+}
+
+.custom-tabs .nav-link.active i {
+    color: #fff;
+}
+
+.custom-tabs .nav-link.active {
+    background: linear-gradient(90deg, #0d6efd, #4aa3ff);
+}
+
+/* SECTIONS CV */
+.cv-section {
+    display: none;
+    opacity: 0;
+    transform: translateY(20px);
+    background-color: #0d6efd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    transition: all 0.5s ease;
+}
+
+/* SECTION ACTIVE */
+.active-section {
+    display: block;
+    opacity: 1;
+}
+
+/* TITRES SECTIONS */
+.section-title {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 15px;
+    transition: color 0.5s ease;
+}
+
+/* Inversion couleurs section active */
+.cv-section.active-section {
+    background-color: #fff;
+}
+
+.cv-section.active-section .section-title {
+    color: #0d6efd;
+}
+
+/* PHOTO CARD & IMAGE */
+.profile-card {
+    width: 230px;
+    height: 230px;
+    border-radius: 20px;
+    padding: 6px;
+    background: linear-gradient(135deg, #0d6efd, #4aa3ff);
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: glowPulse 2.5s infinite ease-in-out;
+    margin-left: 80px;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Glow animation sur photo */
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 8px rgba(0, 123, 255, 0.4); }
+    50% { box-shadow: 0 0 16px rgba(0, 123, 255, 0.8); }
+    100% { box-shadow: 0 0 8px rgba(0, 123, 255, 0.4); }
+}
+
+/* SIGNATURE SOUS L'IMAGE */
+.signature-text {
+    font-family: "Brush Script MT", "Dancing Script", "Segoe Script", cursive;
+    font-size: 0.8rem;
+    text-align: center;
+    color: #314862;
+    margin-top: 8px;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+
+    letter-spacing: 1px;
+    font-style: italic;
+}
+
+/* Animation via JS */
+.signature-text.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FOOTER */
+.footer {
+    background-color: #0d6efd;
+    color: #fff;
+    font-weight: 500;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Icônes de contact */
+.contact-icon {
+    color: #314862;
+    margin-right: 5px;
+    transition: transform 0.3s ease;
+}
+
+.contact-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Fade-in paragraphes section Informations */
+.fade-paragraph {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-paragraph.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animation fade-in des sections internes */
+.section-content.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section-content.fade-in-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
